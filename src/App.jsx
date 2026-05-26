@@ -1,5 +1,6 @@
 import React from 'react';
 import { Movies } from "./components/Movies";
+import { SignUp } from './components/SignUp';
 
 export default function App() {
 
@@ -41,6 +42,10 @@ export default function App() {
             <Movies movie={movie3}/>
             <Movies movie={movie4}/>
             <Movies movie={movie5}/>
+
+            <hr/>
+
+<SignUp />
 
         </div>
     )
